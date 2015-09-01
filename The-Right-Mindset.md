@@ -11,3 +11,7 @@ Producing confident learners comes from praising the process they engage in, as 
 * Just because I may struggle with all these new concepts at first doesn't mean I won't be good at it.
 * The more effort I put into this program, the more I will get out of it.
 * Work in groups/get help from peers & instructors/ask questions
+
+Sources:
+https://www.ted.com/talks/carol_dweck_the_power_of_believing_that_you_can_improve?language=en
+http://ed.ted.com/on/UA77FlTc
